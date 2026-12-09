@@ -1,4 +1,4 @@
-# EO-Modulated Comb Simulation Based on the Integration Hamiltonian
+# Strong-coupling EO-Modulated Comb Simulation Based on the Integration Hamiltonian
 
 A Python notebook for steady-state electro-optically modulated frequency-comb simulation using the integration Hamiltonian approach. The calculation retains the full complex EO phase factor, constructs the coupling matrix between frequency modes from its Fourier coefficients, and solves the cavity feedback equations. The output spectrum includes interference between direct pump transmission and the coupled-out cavity field.
 
